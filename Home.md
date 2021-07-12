@@ -1,1 +1,1 @@
-Welcome to the Hex-Capstone wiki!
+Welcome to the Planetary Empires wiki!
